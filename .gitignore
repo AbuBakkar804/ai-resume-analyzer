@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+ml_env/
+*.env
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+test.py
